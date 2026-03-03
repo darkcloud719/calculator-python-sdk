@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nick-calculator"
+version = "0.1.0"
+description = "A simple calculator SDK written in Python"
+readme = "README.md"
+
+authors = [
+    { name = "Nick Chang", email = "shenghuai0719@gmail.com"}
+]
+
+license = { text = "MIT" }
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://github.com/shenghuai0719/calculator-python"
